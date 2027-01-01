@@ -1,7 +1,7 @@
 # 🧠 LeetCode DSA Solutions
 
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-0-blue?style=flat-square)
-![Streak](https://img.shields.io/badge/Current%20Streak-0%20days-orange?style=flat-square)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-1-blue?style=flat-square)
+![Streak](https://img.shields.io/badge/Current%20Streak-2%20days-orange?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-Python-yellow?style=flat-square&logo=python)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
 
@@ -14,7 +14,7 @@ Each solution includes the approach, time/space complexity, and clean Python cod
 
 | # | Topic | Problems Solved | Folder |
 |---|-------|----------------|--------|
-| 1 | Arrays & Hashing | 0 / 9 | [arrays-hashing/](./arrays-hashing/) |
+| 1 | Arrays & Hashing | 1 / 9 | [arrays-hashing/](./arrays-hashing/) |
 | 2 | Two Pointers & Sliding Window | 0 / 8 | [two-pointers/](./two-pointers/) |
 | 3 | Stacks & Linked Lists | 0 / 9 | [stacks-linked-lists/](./stacks-linked-lists/) |
 | 4 | Binary Search & Sorting | 0 / 7 | [binary-search/](./binary-search/) |
@@ -32,7 +32,7 @@ Each solution includes the approach, time/space complexity, and clean Python cod
 
 | # | Problem | Difficulty | Topic | Date Solved | LeetCode Link |
 |---|---------|------------|-------|-------------|---------------|
-| 1 | Two Sum | Easy | Arrays & Hashing | — | [Link](https://leetcode.com/problems/two-sum/) |
+| 1 | Two Sum | Easy | Arrays & Hashing | 2027-01-01 | [Link](https://leetcode.com/problems/two-sum/) |
 | 2 | Best Time to Buy and Sell Stock | Easy | Arrays & Hashing | — | [Link](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) |
 | 3 | Contains Duplicate | Easy | Arrays & Hashing | — | [Link](https://leetcode.com/problems/contains-duplicate/) |
 | 4 | Valid Anagram | Easy | Arrays & Hashing | — | [Link](https://leetcode.com/problems/valid-anagram/) |
