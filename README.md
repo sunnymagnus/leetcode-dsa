@@ -16,10 +16,10 @@ Each solution includes the approach, time/space complexity, and clean Python cod
 |---|-------|----------------|--------|
 | 1 | Arrays & Hashing | 0 / 9 | [arrays-hashing/](./arrays-hashing/) |
 | 2 | Two Pointers & Sliding Window | 0 / 8 | [two-pointers/](./two-pointers/) |
-| 3 | Stacks & Linked Lists | 0 / 8 | [stacks-linked-lists/](./stacks-linked-lists/) |
+| 3 | Stacks & Linked Lists | 0 / 9 | [stacks-linked-lists/](./stacks-linked-lists/) |
 | 4 | Binary Search & Sorting | 0 / 7 | [binary-search/](./binary-search/) |
-| 5 | Trees | 0 / 8 | [trees/](./trees/) |
-| 6 | Recursion & Backtracking | 0 / 6 | [recursion-backtracking/](./recursion-backtracking/) |
+| 5 | Trees | 0 / 11 | [trees/](./trees/) |
+| 6 | Recursion & Backtracking | 0 / 4 | [recursion-backtracking/](./recursion-backtracking/) |
 | 7 | Graphs | 0 / 7 | [graphs/](./graphs/) |
 | 8 | Dynamic Programming | 0 / 7 | [dynamic-programming/](./dynamic-programming/) |
 | 9 | Mixed / Mock Rounds | 0 / 5 | [mock-rounds/](./mock-rounds/) |
