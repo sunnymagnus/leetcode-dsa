@@ -1,7 +1,7 @@
 # 🧠 LeetCode DSA Solutions
 
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-0-blue?style=flat-square)
-![Streak](https://img.shields.io/badge/Current%20Streak-0%20days-orange?style=flat-square)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-1-blue?style=flat-square)
+![Streak](https://img.shields.io/badge/Current%20Streak-2%20days-orange?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-Python-yellow?style=flat-square&logo=python)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
 
@@ -14,7 +14,7 @@ Each solution includes the approach, time/space complexity, and clean Python cod
 
 | # | Topic | Problems Solved | Folder |
 |---|-------|----------------|--------|
-| 1 | Arrays & Hashing | 0 / 9 | [arrays-hashing/](./arrays-hashing/) |
+| 1 | Arrays & Hashing | 1 / 9 | [arrays-hashing/](./arrays-hashing/) |
 | 2 | Two Pointers & Sliding Window | 0 / 8 | [two-pointers/](./two-pointers/) |
 | 3 | Stacks & Linked Lists | 0 / 9 | [stacks-linked-lists/](./stacks-linked-lists/) |
 | 4 | Binary Search & Sorting | 0 / 7 | [binary-search/](./binary-search/) |
@@ -32,7 +32,7 @@ Each solution includes the approach, time/space complexity, and clean Python cod
 
 | # | Problem | Difficulty | Topic | Date Solved | LeetCode Link |
 |---|---------|------------|-------|-------------|---------------|
-| 1 | Two Sum | Easy | Arrays & Hashing | — | [Link](https://leetcode.com/problems/two-sum/) |
+| 1 | Two Sum | Easy | Arrays & Hashing | 2027-01-01 | [Link](https://leetcode.com/problems/two-sum/) |
 | 2 | Best Time to Buy and Sell Stock | Easy | Arrays & Hashing | — | [Link](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) |
 | 3 | Contains Duplicate | Easy | Arrays & Hashing | — | [Link](https://leetcode.com/problems/contains-duplicate/) |
 | 4 | Valid Anagram | Easy | Arrays & Hashing | — | [Link](https://leetcode.com/problems/valid-anagram/) |
@@ -94,6 +94,50 @@ Each solution includes the approach, time/space complexity, and clean Python cod
 | 60 | Longest Increasing Subsequence | Medium | Dynamic Programming | — | [Link](https://leetcode.com/problems/longest-increasing-subsequence/) |
 | 61 | Coin Change | Medium | Dynamic Programming | — | [Link](https://leetcode.com/problems/coin-change/) |
 | 62 | Word Break | Medium | Dynamic Programming | — | [Link](https://leetcode.com/problems/word-break/) |
+
+### Phase 2: Advanced (63–101)
+
+| # | Problem | Difficulty | Topic | Date Solved | LeetCode Link |
+|---|---|---|---|---|---|
+| 63 | Kth Largest Element in an Array | Medium | Heaps | — | [Link](https://leetcode.com/problems/kth-largest-element-in-an-array/) |
+| 64 | Last Stone Weight | Easy | Heaps | — | [Link](https://leetcode.com/problems/last-stone-weight/) |
+| 65 | K Closest Points to Origin | Medium | Heaps | — | [Link](https://leetcode.com/problems/k-closest-points-to-origin/) |
+| 66 | Task Scheduler | Medium | Heaps | — | [Link](https://leetcode.com/problems/task-scheduler/) |
+| 67 | Find Median from Data Stream | Hard | Heaps | — | [Link](https://leetcode.com/problems/find-median-from-data-stream/) |
+| 68 | Jump Game | Medium | Greedy & Intervals | — | [Link](https://leetcode.com/problems/jump-game/) |
+| 69 | Jump Game II | Medium | Greedy & Intervals | — | [Link](https://leetcode.com/problems/jump-game-ii/) |
+| 70 | Gas Station | Medium | Greedy & Intervals | — | [Link](https://leetcode.com/problems/gas-station/) |
+| 71 | Non-overlapping Intervals | Medium | Greedy & Intervals | — | [Link](https://leetcode.com/problems/non-overlapping-intervals/) |
+| 72 | Partition Labels | Medium | Greedy & Intervals | — | [Link](https://leetcode.com/problems/partition-labels/) |
+| 73 | Implement Trie Prefix Tree | Medium | Tries & Hard Trees | — | [Link](https://leetcode.com/problems/implement-trie-prefix-tree/) |
+| 74 | Design Add and Search Words Data Structure | Medium | Tries & Hard Trees | — | [Link](https://leetcode.com/problems/design-add-and-search-words-data-structure/) |
+| 75 | Word Search II | Hard | Tries & Hard Trees | — | [Link](https://leetcode.com/problems/word-search-ii/) |
+| 76 | Binary Tree Maximum Path Sum | Hard | Tries & Hard Trees | — | [Link](https://leetcode.com/problems/binary-tree-maximum-path-sum/) |
+| 77 | Serialize and Deserialize Binary Tree | Hard | Tries & Hard Trees | — | [Link](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) |
+| 78 | Longest Consecutive Sequence | Medium | Window & Stack | — | [Link](https://leetcode.com/problems/longest-consecutive-sequence/) |
+| 79 | Daily Temperatures | Medium | Window & Stack | — | [Link](https://leetcode.com/problems/daily-temperatures/) |
+| 80 | Trapping Rain Water | Hard | Window & Stack | — | [Link](https://leetcode.com/problems/trapping-rain-water/) |
+| 81 | Minimum Window Substring | Hard | Window & Stack | — | [Link](https://leetcode.com/problems/minimum-window-substring/) |
+| 82 | Sliding Window Maximum | Hard | Window & Stack | — | [Link](https://leetcode.com/problems/sliding-window-maximum/) |
+| 83 | Largest Rectangle in Histogram | Hard | Window & Stack | — | [Link](https://leetcode.com/problems/largest-rectangle-in-histogram/) |
+| 84 | LRU Cache | Medium | Linked List & Design | — | [Link](https://leetcode.com/problems/lru-cache/) |
+| 85 | Copy List with Random Pointer | Medium | Linked List & Design | — | [Link](https://leetcode.com/problems/copy-list-with-random-pointer/) |
+| 86 | Merge k Sorted Lists | Hard | Linked List & Design | — | [Link](https://leetcode.com/problems/merge-k-sorted-lists/) |
+| 87 | Reverse Nodes in k-Group | Hard | Linked List & Design | — | [Link](https://leetcode.com/problems/reverse-nodes-in-k-group/) |
+| 88 | Rotting Oranges | Medium | Advanced Graphs | — | [Link](https://leetcode.com/problems/rotting-oranges/) |
+| 89 | Redundant Connection | Medium | Advanced Graphs | — | [Link](https://leetcode.com/problems/redundant-connection/) |
+| 90 | Network Delay Time | Medium | Advanced Graphs | — | [Link](https://leetcode.com/problems/network-delay-time/) |
+| 91 | Cheapest Flights Within K Stops | Medium | Advanced Graphs | — | [Link](https://leetcode.com/problems/cheapest-flights-within-k-stops/) |
+| 92 | Min Cost to Connect All Points | Medium | Advanced Graphs | — | [Link](https://leetcode.com/problems/min-cost-to-connect-all-points/) |
+| 93 | Word Ladder | Hard | Advanced Graphs | — | [Link](https://leetcode.com/problems/word-ladder/) |
+| 94 | Unique Paths | Medium | Harder DP | — | [Link](https://leetcode.com/problems/unique-paths/) |
+| 95 | Longest Common Subsequence | Medium | Harder DP | — | [Link](https://leetcode.com/problems/longest-common-subsequence/) |
+| 96 | Edit Distance | Medium | Harder DP | — | [Link](https://leetcode.com/problems/edit-distance/) |
+| 97 | Partition Equal Subset Sum | Medium | Harder DP | — | [Link](https://leetcode.com/problems/partition-equal-subset-sum/) |
+| 98 | Coin Change II | Medium | Harder DP | — | [Link](https://leetcode.com/problems/coin-change-ii/) |
+| 99 | Burst Balloons | Hard | Harder DP | — | [Link](https://leetcode.com/problems/burst-balloons/) |
+| 100 | Median of Two Sorted Arrays | Hard | Hard Mix | — | [Link](https://leetcode.com/problems/median-of-two-sorted-arrays/) |
+| 101 | N-Queens | Hard | Hard Mix | — | [Link](https://leetcode.com/problems/n-queens/) |
 
 ---
 

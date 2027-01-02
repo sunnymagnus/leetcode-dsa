@@ -52,11 +52,13 @@ for i, line in enumerate(lines):
     if not link:
         continue
     cells = line.split("|")
-    t = topic_folder[cells[4].strip()]
-    total[t] += 1
+    t = topic_folder.get(cells[4].strip())
+    if t is not None:
+        total[t] += 1
     date = solved.get(link.group(1))
     if date:
-        done[t] += 1
+        if t is not None:
+            done[t] += 1
         dates.append(date)
         matched.add(link.group(1))
     cells[5] = f" {date or '—'} "
